@@ -20,7 +20,18 @@ It discovers, registers, monitors, and controls AI agents (OpenClaw, Hermes Agen
 - [Operations Runbook](docs/OPERATIONS.md) — installation, operation and recovery
 - [Phase 7 Production Operations](docs/PHASE-7-PRODUCTION-OPERATIONS.md) — hardened deployment, TLS edge, backups, rollout, rollback and disaster recovery
 - [ATT&CK + Evidence](docs/ATTACK-AUDIT.md) — intelligence, findings and provenance
+- [Verification Report](docs/VERIFICATION.md) — clean-clone build, startup-crash fix, screenshots, troubleshooting, update
 - [Roadmap](docs/ROADMAP.md) — implementation phases and definition of done
+
+## Screenshots
+
+| | | |
+|---|---|---|
+| ![Overview](docs/screenshots/verification/02-overview.png) | ![Operator console](docs/screenshots/verification/03-operator-console.png) | ![Safety](docs/screenshots/verification/08-safety.png) |
+| Overview after a clean install | Operator console | Safety / guardrails |
+
+*All ten views and the clean-install verification are in the
+[verification report](docs/VERIFICATION.md).*
 
 ## Quick start
 
